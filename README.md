@@ -8,7 +8,11 @@
 
 B.S. CS 2026 + MBA 2027
 
-I build automated data pipelines and analytics solutions, transforming messy, multi-source enterprise data into reliable, actionable insights, with production experience at Mercedes-Benz U.S. International. Open to data & analytic engineering roles in Dallas, TX.
+I build software, data pipelines, and applied AI systems that connect enterprise data, automate workflows, and support reliable decisions. My experience spans enterprise IT and analytics at Mercedes-Benz U.S. International, institutional research at The University of Alabama, and full-stack and document intelligence projects.
+
+Open to software engineering, data engineering, applied AI, analytics engineering, and technical solutions roles in Dallas, TX.
+
+[Portfolio](https://meganmulcahy.github.io)
 
 ## Skills
 
@@ -22,6 +26,8 @@ I build automated data pipelines and analytics solutions, transforming messy, mu
 ![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 **Data Infrastructure**
+
+Microsoft Fabric, Lakehouse, Apache Spark (PySpark), and Delta Lake — hands-on exposure.
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -54,3 +60,12 @@ I build automated data pipelines and analytics solutions, transforming messy, mu
 ![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![PyMuPDF](https://img.shields.io/badge/PyMuPDF-00599C?style=for-the-badge)
 ![PaddleOCR](https://img.shields.io/badge/PaddleOCR-0062B0?style=for-the-badge)
+
+
+## Selected projects
+
+- [Document RAG Pipeline](https://github.com/MeganMulcahy/RAG-Pipeline-using-LlamaIndex) — document ingestion, hybrid retrieval, cross-encoder reranking, and grounded answers.
+- [PhD Student Data Collection Portal](https://github.com/MeganMulcahy/PhD-Student-Data-Collection-Portal) — React, Node.js, PostgreSQL, Google Cloud SQL, and Docker.
+- [Enterprise project portfolio](https://meganmulcahy.github.io) — data integration, analytics, and workflow automation.
+
+</div>
